@@ -1,0 +1,12 @@
+{
+  "project": "BotTask Escrow",
+  "contract": "BotTaskEscrow",
+  "network": "Bohr / BOT Chain Testnet",
+  "chainId": 968,
+  "deployer": "0x5D7138286b55C38c30fd68b56aC58a2792F67A28",
+  "address": "0x950Ac613D81F7f001e1152A6F34D2F366B9d48b8",
+  "transactionHash": "0x8511868f8d6d5883d3581d1574aa41c74fe1c361c25c67240253fb9002508836",
+  "explorerAddress": "https://scan.bohr.life/address/0x950Ac613D81F7f001e1152A6F34D2F366B9d48b8",
+  "explorerTransaction": "https://scan.bohr.life/tx/0x8511868f8d6d5883d3581d1574aa41c74fe1c361c25c67240253fb9002508836",
+  "deployedAt": "2026-07-07T21:20:41.142Z"
+}

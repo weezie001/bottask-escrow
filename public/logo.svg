@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="BotTask Escrow">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f46e5"/>
+      <stop offset="1" stop-color="#3730a3"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#g)"/>
+  <path d="M23 30 v-4 a9 9 0 0 1 18 0 v4" fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round"/>
+  <rect x="17" y="30" width="30" height="21" rx="5.5" fill="#ffffff"/>
+  <path d="M26 40.5 l4.2 4.2 L39 35" fill="none" stroke="#4f46e5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

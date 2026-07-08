@@ -1,0 +1,38 @@
+{
+  "name": "bottask-escrow-board",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "An on-chain escrow task board for autonomous agents and human workers, settled on BOT Chain.",
+  "keywords": [
+    "escrow",
+    "task-board",
+    "bot-chain",
+    "payments",
+    "settlement",
+    "agents"
+  ],
+  "license": "MIT",
+  "escrow": {
+    "displayName": "BotTask Escrow",
+    "contractName": "BotTaskEscrow",
+    "network": "bohr-testnet"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview",
+    "contracts:compile": "hardhat compile",
+    "contracts:deploy": "hardhat run scripts/deploy.cjs --network botTestnet"
+  },
+  "dependencies": {
+    "@nomicfoundation/hardhat-ethers": "^3.0.8",
+    "@vitejs/plugin-react": "^4.3.4",
+    "dotenv": "^16.4.7",
+    "ethers": "^6.13.5",
+    "hardhat": "^2.22.19",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^6.0.7"
+  }
+}
